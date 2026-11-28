@@ -1,6 +1,9 @@
 package com.example.rezervacija_servisnega_termina;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
+import android.widget.EditText;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +23,21 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+    }
+    public void odpriRac (View view){
+        Intent intent= new Intent(MainActivity.this, RezervacijaActivity.class);
+        intent.putExtra("naziv", "Računalnik");
+        startActivity(intent);
+    }
+    public void odpriTel (View view){
+        Intent intent= new Intent(MainActivity.this, RezervacijaActivity.class);
+        intent.putExtra("naziv", "Telefon");
+        startActivity(intent);
+    }
+    public void odpriTis (View view){
+        Intent intent= new Intent(MainActivity.this, RezervacijaActivity.class);
+        intent.putExtra("naziv", "Tiskalnik");
+        startActivity(intent);
+
     }
 }

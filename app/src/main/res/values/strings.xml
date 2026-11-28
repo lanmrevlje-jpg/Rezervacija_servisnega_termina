@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">Rezervacija_servisnega_termina</string>
+    <string-array name="vrednosti">
+        <item>Diagnostika</item>
+        <item>Popravilo</item>
+        <item>Nadgradnja</item>
+        <item>Drugo</item>
+    </string-array>
 </resources>
