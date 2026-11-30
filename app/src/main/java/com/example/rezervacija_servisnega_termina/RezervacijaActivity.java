@@ -3,6 +3,7 @@ package com.example.rezervacija_servisnega_termina;
 import android.app.AlertDialog;
 import android.app.DatePickerDialog;
 import android.app.TimePickerDialog;
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.AdapterView;
@@ -27,6 +28,11 @@ import java.util.Locale;
 public class RezervacijaActivity extends AppCompatActivity {
 
     String izbranKontakt="";
+
+    public void odpriZat (View view){
+        Intent intent= new Intent(RezervacijaActivity.this, MainActivity.class);
+        startActivity(intent);
+    }
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -64,6 +70,7 @@ public class RezervacijaActivity extends AppCompatActivity {
 
             }
         });
+
         TextView tvDatum=findViewById(R.id.editTextDate2);
         tvDatum.setOnClickListener(v -> {
 
